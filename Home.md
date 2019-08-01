@@ -10,8 +10,8 @@
 ## DNS
 
 ~~~
- DNS IPv4: 172.104.93.80 @53 / @5003`
- DNS IPv6: [2400:8902::f03c:91ff:feda:c514] @53 / @5003`
+ DNS IPv4: 172.104.93.80 port 53 or port 5003`
+ DNS IPv6: [2400:8902::f03c:91ff:feda:c514] port 53 or port 5003`
 ~~~
 
 ## DNSCrypt
