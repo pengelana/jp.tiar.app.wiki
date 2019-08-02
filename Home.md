@@ -1,7 +1,7 @@
 # jp.tiar.app
 
 ## Features
-* No filter
+* No Censorship
 * No logs
 * No ECS
 * DNSSEC Validation
