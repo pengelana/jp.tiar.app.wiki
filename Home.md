@@ -3,11 +3,12 @@
 Public DNS Server in Japan.
 
 ## Features
-* No Censorship
-* No logs
-* No ECS
-* DNSSEC Validation
-* Free
+- [x] No Censorship
+- [x] DNS 0x20
+- [x] DNSSEC Validation
+- [x] No EDNS Client Subnet (ECS)
+- [x] No logs
+- [x] Free
 
 ## Table of Contents
 
